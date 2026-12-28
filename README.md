@@ -4,7 +4,7 @@
 
 Estudante de Ciência da Computação na UFCG e estagiário no Virtus, onde trabalho com RAG, MCP e chatbots. Tenho interesse em construir aplicações com LLMs que possam ser testadas, medidas e mantidas, da API ao banco de dados.
 
-**In English:** Computer Science student at UFCG (Brazil) and intern at Virtus, working with RAG, MCP and chatbots. I focus on backend and applied AI.
+**In English:** Computer Science student at UFCG (Brazil) and intern at Virtus, working with RAG, MCP and chatbots. I focus on backend and applied AI. The four main projects below have an English README.
 
 ## Tecnologias
 
@@ -27,7 +27,7 @@ Aplicação web pessoal para tarefas, metas, finanças e estudos. Em produção,
 `TypeScript` `React` `Hono` `Cloudflare`
 
 **[AstroVoluntario](https://github.com/iMathCC/AstroVoluntario)**\
-API REST em que ONGs consultam perfis de voluntários sem ver dados pessoais, com autenticação JWT e controle de acesso por papel.\
+API REST em que ONGs consultam perfis de voluntários sem ver dados pessoais. Tem controle de acesso por papel, limite de tentativas de login que resiste a acessos simultâneos e logout que revoga o token.\
 `Java` `Spring Boot` `PostgreSQL`
 
 **[short-url-api](https://github.com/iMathCC/short-url-api)**\
@@ -37,7 +37,7 @@ Encurtador de links pequeno, com contagem de cliques correta sob acessos simult�
 ## Projetos em equipe
 
 **[Arena](https://github.com/victormuniz-dev/psoft-arena)**\
-Plataforma que avalia soluções de projeto de software com LLMs. Projeto da disciplina de Projeto de Software, em equipe de cinco. Fiz o cadastro de problemas, a criação de atividades, a consulta de resultados e o desempenho do estudante, e integrei as entregas das etapas 2 a 4.\
+Plataforma que avalia soluções de projeto de software com LLMs. Projeto da disciplina de Projeto de Software, em equipe de cinco. Fiz o cadastro de problemas, a criação de atividades, a consulta de resultados e o desempenho do estudante, e integrei as entregas das etapas 2 a 4 (US6 a US20). A [versão final](https://github.com/victormuniz-dev/psoft-arena/pull/26) reúne as 20 histórias de usuário do projeto.\
 `Java` `Spring Boot` · [meus PRs](https://github.com/victormuniz-dev/psoft-arena/pulls?q=is%3Apr+author%3AiMathCC)
 
 **[CampusLiving](https://github.com/DevBrunoUchoa/projeto-es-sistema-imobiliario)**\
