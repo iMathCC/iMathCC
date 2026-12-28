@@ -4,11 +4,13 @@
 
 Estudante de Ciência da Computação na UFCG e estagiário no Virtus, onde trabalho com RAG, MCP e chatbots. Tenho interesse em construir aplicações com LLMs que possam ser testadas, medidas e mantidas, da API ao banco de dados.
 
+**In English:** Computer Science student at UFCG (Brazil) and intern at Virtus, working with RAG, MCP and chatbots. I focus on backend and applied AI.
+
 ## Tecnologias
 
 | Área | Ferramentas |
 | --- | --- |
-| IA | RAG, MCP, agentes, Gemini API, avaliação de LLMs |
+| IA | RAG, MCP, tool calling, Gemini API, avaliação de LLMs |
 | Backend | Python, FastAPI, Java, Spring Boot |
 | Dados | PostgreSQL, pgvector, SQLAlchemy |
 | Web | TypeScript, React |
@@ -25,8 +27,22 @@ Aplicação web pessoal para tarefas, metas, finanças e estudos. Em produção,
 `TypeScript` `React` `Hono` `Cloudflare`
 
 **[AstroVoluntario](https://github.com/iMathCC/AstroVoluntario)**\
-API REST que conecta voluntários a causas sociais, com autenticação JWT e controle de acesso por papel.\
+API REST em que ONGs consultam perfis de voluntários sem ver dados pessoais, com autenticação JWT e controle de acesso por papel.\
 `Java` `Spring Boot` `PostgreSQL`
+
+**[short-url-api](https://github.com/iMathCC/short-url-api)**\
+Encurtador de links pequeno, com contagem de cliques correta sob acessos simultâneos.\
+`Python` `FastAPI` `SQLite` `Docker`
+
+## Projetos em equipe
+
+**[Arena](https://github.com/victormuniz-dev/psoft-arena)**\
+Plataforma que avalia soluções de projeto de software com LLMs. Projeto da disciplina de Projeto de Software, em equipe de cinco. Fiz o cadastro de problemas, a criação de atividades, a consulta de resultados e o desempenho do estudante, e integrei as entregas das etapas 2 a 4.\
+`Java` `Spring Boot` · [meus PRs](https://github.com/victormuniz-dev/psoft-arena/pulls?q=is%3Apr+author%3AiMathCC)
+
+**[CampusLiving](https://github.com/DevBrunoUchoa/projeto-es-sistema-imobiliario)**\
+Plataforma de moradia para estudantes. Projeto acadêmico encerrado, da disciplina de Engenharia de Software. Trabalhei no backend: cadastro, login com JWT e Google, anúncios e administração.\
+`Java` `Spring Boot` `PostgreSQL` · [meus PRs](https://github.com/DevBrunoUchoa/projeto-es-sistema-imobiliario/pulls?q=is%3Apr+author%3AiMathCC)
 
 ## Contato
 
